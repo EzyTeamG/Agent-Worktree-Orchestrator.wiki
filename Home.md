@@ -1,4 +1,4 @@
-<video controls src="https://raw.githubusercontent.com/EzyTeamG/Agent-Worktree-Orchestrator/main/awo-herdr-demo.mp4"></video>
+
 Agent Worktree Orchestrator (AWO) gives each implementation worker its own Git checkout and branch. The CTO is the Codex or Claude Code session coordinating the run. AWO collects the changes on a local candidate branch and records which checks passed on that commit.
 
 | Start here | What you will do |
