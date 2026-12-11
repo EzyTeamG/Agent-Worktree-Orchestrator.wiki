@@ -1,6 +1,6 @@
 Use the Herdr TUI backend when you want to watch worker panes in separate Git checkouts. You can lead with either Codex or Claude Code. Herdr manages the interactive workspace, and AWO records the candidate commit and its verification. The [ten-second demo](Home) shows how those pieces fit together.
 
-![alt]https://raw.githubusercontent.com/EzyTeamG/Agent-Worktree-Orchestrator/refs/heads/main/media/awo-herdr-demo.gif(url)
+![alt](https://raw.githubusercontent.com/EzyTeamG/Agent-Worktree-Orchestrator/refs/heads/main/media/awo-herdr-demo.gif)
 
 ## Preview from a managed pane
 
